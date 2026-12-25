@@ -265,7 +265,7 @@ template:
         value: /home/runner/arc-cache-save.sh
       - name: ARC_NAS_CACHE_DIR
         value: /mnt/nas-cache/v1
-      image: ghcr.io/atoz-project/arc-runner-golang:v2.0.0
+      image: ghcr.io/atoz-project/arc-runner-golang:v2.0.1
       name: runner
       volumeMounts:
         - name: cache

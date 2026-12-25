@@ -5,7 +5,7 @@
 #
 # Base: official GitHub Actions runner image, pinned to the latest stable release.
 # Check for updates: https://github.com/actions/runner/releases
-FROM ghcr.io/actions/actions-runner:2.337.0
+FROM ghcr.io/actions/actions-runner:2.339.1
 
 # GO_VERSIONS: space-separated patch versions baked into the hostedtoolcache.
 # The baked lines are a CACHE, not a boundary — setup-go still resolves and

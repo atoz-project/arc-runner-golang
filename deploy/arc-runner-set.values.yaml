@@ -27,7 +27,7 @@ template:
       # floating tags silently drift on every runner release and defeat ECI
       # ImageCache (exact name:tag match). Bump deliberately with a release
       # note — same convention as the golang/rust sets.
-      image: ghcr.io/actions/actions-runner:2.337.0
+      image: ghcr.io/actions/actions-runner:2.339.1
       name: runner
       # 2026-09-18 churn root cause: without an explicit command the pod runs
       # the image's default ENTRYPOINT, which exits 0 in <1s on ECI (reproduced
